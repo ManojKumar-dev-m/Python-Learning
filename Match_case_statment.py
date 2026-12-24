@@ -1,0 +1,55 @@
+# Match - Case Statement (switch) = An alternative to using many 'elif' statements
+#                                   Executes some code if a value matches a 'case'
+#                                   Benefits: Cleaner and syntax is more readable
+
+# def day_of_week(day):
+#     if day == 1:
+#         return "It is Sunday"
+#     elif day == 2:
+#         return "It is Monday"
+#     elif day == 3:
+#         return "It is Tuesday"
+#     elif day == 4:
+#         return "It is Wednesday"
+#     elif day == 5:
+#         return "It is Thursday"
+#     elif day == 6:
+#         return "It is Friday"
+#     elif day == 7:
+#         return "It is Saturday"
+#     else:
+#         return "Invalid Input"
+
+# def day_of_week(day):
+#     match day:
+#         case 1:
+#             return "It is Sunday"
+#         case 2:
+#             return "It is Monday"
+#         case 3:
+#             return "It is Tuesday"
+#         case 4:
+#             return "It is Wednesday"
+#         case 5:
+#             return "It is Thursday"
+#         case 6:
+#             return "It is Friday"
+#         case 7:
+#             return "It is Saturday"
+#         case _:
+#             return "Invalid Input"
+
+def is_weekend(day):
+    match day:
+        case "Saturday" | "Sunday":
+            return True
+        case "Monday" | "Tuesday" | "Wednesday" | "Thursday" | "Friday":
+            return False
+        case _:
+            return False
+        
+# day = int(input("Enter the Day: "))
+# print(day_of_week(day))
+
+day = input("Enter the Day to Check if it is Weekend or Not: ")
+print(is_weekend(day))
